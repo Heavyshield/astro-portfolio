@@ -61,21 +61,21 @@ export default function About(props) {
                 <p className="mb-4">
                   <span
                     className="number"
-                    data-number={props?.personalInfo[0]?.data?.completeProject}
+                    data-number={props?.personalInfo[0]?.data?.completeCertification}
                   >
                     0
                   </span>
                   &nbsp;
-                  <span>Project completed</span>
+                  <span>Certifications</span>
                 </p>
                 <p className="frontText">
                   <a
-                    href={props?.personalInfo[0]?.data?.resume}
-                    className="btn btn-primary py-3 px-3"
-                    download
-                  >
-                    Download CV
-                  </a>
+                        href={props?.personalInfo[0]?.data?.certificationLink}
+                        target="_blank"
+                        className="btn btn-primary py-3 px-4"
+                      >
+                        See certifications
+                      </a>{" "}
                 </p>
               </div>
             </div>

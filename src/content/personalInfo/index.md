@@ -13,6 +13,7 @@ zip: CP31000
 email: tlasserre.cloud@gmail.com
 phone: by private message
 completeProject: 8
+completeCertification: 6
 selfImg1: /assets/images/compressed/profil-1.webp
 selfImg2: /assets/images/compressed/profil-1.webp
 behindTitle: About
@@ -20,5 +21,6 @@ frontTitle: About Me
 Line: 'https://www.linkedin.com/in/t-lasserre/'
 hireLink: 'https://www.linkedin.com/in/t-lasserre/'
 workLink: 'https://github.com/Heavyshield'
+certificationLink: 'https://www.credly.com/users/thibaud-lasserre'
 resume: assets/resume/Resume_T_Lasserre_2025_EN.pdf
 ---
