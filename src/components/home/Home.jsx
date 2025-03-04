@@ -1,3 +1,5 @@
+import "./Home.css"
+
 export default function Home(props) {
   return (
     <section id="home-section" className="hero">

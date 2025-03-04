@@ -1,0 +1,8 @@
+@media (max-width: 767px) {
+  .hero {
+    height: 72vh !important;
+  }
+  .owl-dots {
+    height: 10vh !important;
+  }
+}
