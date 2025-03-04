@@ -1,0 +1,46 @@
+---
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Astro description" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Links Start -->
+    <link      
+      rel="preconnect"
+      href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900"
+      crossorigin
+      />
+    <link rel="stylesheet" href="assets/css/animate.css" />
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="assets/css/icomoon.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!--Links End -->
+
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+    <!-- Scripts Start -->
+    <script is:inline src="assets/js/jquery.min.js"></script>
+    <script is:inline src="assets/js/jquery-migrate-3.0.1.min.js"></script>
+    <script is:inline src="assets/js/jquery.waypoints.min.js"></script>
+    <script is:inline src="assets/js/jquery.stellar.min.js"></script>
+    <script is:inline src="assets/js/owl.carousel.min.js"></script>
+    <script is:inline src="assets/js/aos.js"></script>
+    <script is:inline src="assets/js/jquery.animateNumber.min.js"></script>
+    <script is:inline src="assets/js/scrollax.min.js"></script>
+    <script is:inline src="assets/js/main.js"></script>
+    <!-- Scripts End -->
+  </body>
+</html>

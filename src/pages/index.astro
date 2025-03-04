@@ -1,0 +1,65 @@
+---
+import Navbar from "../components/navbar/Navbar";
+import Home from "../components/home/Home";
+import About from "../components/about/About";
+import Resume from "../components/resume/Resume";
+import Services from "../components/services/Services";
+import Skills from "../components/skills/Skills";
+import Projects from "../components/projects/Projects";
+import Blogs from "../components/blogs/Blogs";
+import Counter from "../components/counter/Counter";
+import Text from "../components/text/Text";
+// import Contact from "../components/contact/Contact";
+import Footer from "../components/footer/Footer";
+import Loader from "../components/loader/Loader";
+import Layout from "../layouts/Layout.astro";
+
+import { getCollection } from "astro:content";
+import Contact from "../components/contact/Contact.astro";
+
+// Collections
+
+const navbar = await getCollection("navbar");
+const logo = await getCollection("logo");
+const personalInfo = await getCollection("personalInfo");
+const skillsCard = await getCollection("skillsCard");
+const skills = await getCollection("skills");
+const resume = await getCollection("resume");
+const resumeEducation = await getCollection("resumeEducation");
+const resumeExperience = await getCollection("resumeExperience");
+const services = await getCollection("services");
+const servicesCard = await getCollection("servicesCard");
+const projects = await getCollection("projects");
+const projectsCard = await getCollection("projectsCard");
+const blogs = await getCollection("blogs");
+const blogsCard = await getCollection("blogsCard");
+const counter = await getCollection("counter");
+const text = await getCollection("text");
+const contact = await getCollection("contact");
+const contactCard = await getCollection("contactCard");
+const footer = await getCollection("footer");
+---
+
+<Layout title="Resume Thibaud Lasserre - Portfolio Template">
+  
+  <Navbar navbar={navbar} logo={logo} client:load/>
+  <Home personalInfo={personalInfo} />
+  <About personalInfo={personalInfo} />
+  <Resume
+    resume={resume}
+    personalInfo={personalInfo}
+    resumeEducation={resumeEducation}
+    resumeExperience={resumeExperience}
+  />
+  <Services services={services} servicesCard={servicesCard} />
+  <Skills skills={skills} skillsCard={skillsCard} />
+  <Counter counter={counter} />
+  <Blogs blogs={blogs} blogsCard={blogsCard} />
+  <Text text={text} />
+  <!-- <Contact contact={contact} contactCard={contactCard} /> -->
+  <Contact contact={contact} contactCard={contactCard} />
+  <Projects projects={projects} projectsCard={projectsCard} />
+  <Footer footer={footer} />
+  <Loader />
+</Layout>
+

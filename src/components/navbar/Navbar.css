@@ -1,0 +1,4 @@
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link span.isActiveNav:before {
+    visibility: visible;
+    transform: scaleX(1);
+}
