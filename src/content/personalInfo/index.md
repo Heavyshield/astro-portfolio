@@ -6,10 +6,10 @@ line: >-
   seeking a position in the French-speaking region of Switzerland.
 name: Thibaud Lasserre
 role: Cloud Engineer
-city: Toulouse
+city: Geneva
 dob: 'January 14, 1992'
-address: Toulouse
-zip: CP31000
+address: Geneva
+zip: CP12000
 email: tlasserre.cloud@gmail.com
 phone: by private message
 completeProject: 8

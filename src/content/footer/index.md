@@ -5,7 +5,7 @@ aboutLine: >-
 linkTitle: Links
 servicesTitle: Services
 haveAQuestionsTitle: Have a Questions?
-address: 'Toulouse'
+address: 'Geneva'
 phone: by private message
 email: tlasserre.cloud@gmail.com
 copyRightYear: 2024

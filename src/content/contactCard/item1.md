@@ -1,6 +1,6 @@
 ---
 title: Address
-data: 'Toulouse CP31000, FR'
+data: 'Geneva  CP12000, CH'
 icon: icon-map-signs
 ---
 
