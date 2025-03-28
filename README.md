@@ -1,8 +1,6 @@
 # MyResume
 
-The process of creating a website for your resume can be made easier using a website template. Putting your website in a creative light has never been easier. Without writing a single line of code, you can use this template to create an original website that showcases your accomplishments, abilities, and portfolio online.
-
-This elegantly created template is intended to draw attention to your accomplishments and foster confidence. With this design, creating a resume website that looks professional and appealing is no longer a hassle.
+Welcome to the source code for my portfolio website! Built with [Astro](https://astro.build/), this site showcases my projects, certifications, blog posts, and more.
 
 ## Features
 
