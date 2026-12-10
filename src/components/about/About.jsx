@@ -34,16 +34,8 @@ export default function About(props) {
                     <span>{props?.personalInfo[0]?.data?.name}</span>
                   </li>
                   <li className="d-flex">
-                    <span>Date of birth:</span>
-                    <span>{props?.personalInfo[0]?.data?.dob}</span>
-                  </li>
-                  <li className="d-flex">
                     <span>Address:</span>
                     <span>{props?.personalInfo[0]?.data?.address}</span>
-                  </li>
-                  <li className="d-flex">
-                    <span>Zip code:</span>{" "}
-                    <span>{props?.personalInfo[0]?.data?.zip}</span>
                   </li>
                   <li className="d-flex">
                     <span>Email:</span>

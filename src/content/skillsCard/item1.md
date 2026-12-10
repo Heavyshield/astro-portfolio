@@ -1,4 +1,4 @@
 ---
-skillName: "AWS"
-percentage: 95
+skillName: "Cloud architecture"
+items: "AWS (main), Azure · landing zones, IAM, hybrid networking, banking compliance"
 ---

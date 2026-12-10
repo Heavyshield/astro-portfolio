@@ -1,6 +1,5 @@
 ---
 title: Address
-data: 'Geneva  CP12000, CH'
+data: 'Geneva · Toulouse'
 icon: icon-map-signs
 ---
-

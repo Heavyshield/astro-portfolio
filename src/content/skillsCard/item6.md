@@ -1,4 +1,4 @@
 ---
-skillName: "Terraform"
-percentage: 75
+skillName: "Development"
+items: "Python, Go, Kotlin · FastAPI, React, Vue.js · Grafana, Prometheus"
 ---

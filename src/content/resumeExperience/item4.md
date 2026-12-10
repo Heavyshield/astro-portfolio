@@ -1,6 +1,6 @@
 ---
-year: "2021-2021"
-role: "DevOps Engineer"
-company: "Actia"
-bio: "Designed innovative DevOps and SecOps solutions (Dependency-Track, CycloneDX) for the software factory. Implemented robust CI/CD pipelines using Jenkins, Terraform, and Ansible. Trained execution teams on best practices for DevOps and cloud-native technologies."
+year: "2018-2020"
+role: "MLOps Technical Lead"
+company: "Airbus"
+bio: "Technical lead of Airbus Cognitive Services, an MLOps platform on AWS SageMaker used by 50-100 data scientists. Cut the time to get an ML environment by 4 months; the platform stayed in production until 2025. Python backend, Vue.js frontend, ModelOps training."
 ---

@@ -12,7 +12,7 @@ text: >-
   As a FinOps practitioner, I’ve seen my share of budget surprises, but this one deserves its own post.
 
 
-  Imagine this: everything is running smoothly in our AWS environment until… 💸💸💸 A $10K/month anomaly starts brewing.
+  Imagine this: everything is running smoothly in our AWS environment until… 💸💸💸 a cost anomaly starts growing fast, enough to show up on the monthly bill.
   
 
   What caused it? A tiny oversight—we forgot to add an S3 endpoint to a VPC. What should’ve been free traffic turned into expensive cross-regional charges. 🤦‍♂️

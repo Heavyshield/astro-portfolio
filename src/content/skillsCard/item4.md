@@ -1,4 +1,4 @@
 ---
 skillName: "FinOps"
-percentage: 95
+items: "FinOps Foundation framework · Savings Plans, Reserved Instances, forecasting · Kubecost, Infracost, QuickSight"
 ---

@@ -1,4 +1,4 @@
 ---
-skillName: "DevOps"
-percentage: 85
+skillName: "Kubernetes"
+items: "Kubernetes, EKS, Helm, ArgoCD, Karpenter, Docker"
 ---

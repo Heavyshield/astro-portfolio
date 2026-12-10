@@ -30,7 +30,7 @@ export default function Home(props) {
                     I'm <span>{props?.personalInfo[0]?.data?.name}</span>
                   </h1>
                   <h2 className="mb-4">
-                    A FinOps / {props?.personalInfo[0]?.data?.role}
+                    {props?.personalInfo[0]?.data?.role}
                   </h2>
                   <p>
                     <a

@@ -368,9 +368,9 @@ export default defineConfig({
             isTitle: true,
           },
           {
-            type: "number",
-            name: "percentage",
-            label: "Percentage",
+            type: "string",
+            name: "items",
+            label: "Items",
           }
         ]
       },

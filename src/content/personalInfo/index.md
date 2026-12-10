@@ -1,15 +1,13 @@
 ---
 line: >-
-  33-year-old engineer passionate about cloud technologies and an expert in DevOps and
-  FinOps with 7 years of experience. I enable digital transformation by optimizing
-  infrastructures, processes, and costs for secure and scalable cloud environments. Actively
-  seeking a position in the French-speaking region of Switzerland.
+  Cloud & FinOps Architect with 8+ years designing, securing and optimising critical cloud
+  platforms for private banking, aerospace and space. AWS and hybrid architecture,
+  Kubernetes, secure CI/CD and FinOps with measurable results, such as a 15% cut on a
+  satellite operator's whole AWS bill.
 name: Thibaud Lasserre
-role: Cloud Engineer
-city: Geneva
-dob: 'January 14, 1992'
-address: Geneva
-zip: CP12000
+role: Cloud & FinOps Architect
+city: Geneva & Toulouse
+address: Geneva · Toulouse
 email: tlasserre.cloud@gmail.com
 phone: by private message
 completeProject: 8

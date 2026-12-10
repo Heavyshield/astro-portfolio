@@ -1,6 +1,6 @@
 ---
-year: "2023-2024"
-role: "Cloud & DevOps Engineer"
-company: "NEUSTA"
-bio: "Provided consultancy for Airbus, deploying highly available cloud services. Developed real-time data transfer pipelines using AWS Kinesi (Data and Video Streams) to handle video feeds from onboard cameras and IoT streams from cabin equipment. Analyzed client requirements and defined appropriate cloud architectures."
+year: "2020-2021"
+role: "DevOps Engineer (freelance)"
+company: "Actia"
+bio: "Modernised DevOps and DevSecOps practices: Dependency-Track and CycloneDX for vulnerability management, Jenkins CI/CD with Terraform, Ansible and Kaniko on AWS, workflows on Azure. Trained the in-house teams."
 ---

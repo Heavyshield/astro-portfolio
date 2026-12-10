@@ -1,10 +1,9 @@
 ---
 iam: I'm
-available: Available
-freelance: for a permanent contract
+available: Open
+freelance: to new cloud & FinOps challenges
 line: >-
-  I’m planning to relocate to Switzerland with my family in the near future, specifically looking at the Geneva, Lausanne, and Fribourg axis for our new home.
+  Cloud architecture, FinOps and DevOps for regulated and critical environments. Let's talk on LinkedIn.
 hireLink: 'https://www.linkedin.com/in/t-lasserre/'
 backgroundImage: /assets/images/bg_1.jpg
 ---
-
