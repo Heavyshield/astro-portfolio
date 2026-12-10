@@ -6,8 +6,8 @@ line: >-
   satellite operator's whole AWS bill.
 name: Thibaud Lasserre
 role: Cloud & FinOps Architect
-city: Geneva & Toulouse
-address: Geneva · Toulouse
+city: Toulouse
+address: Toulouse, France
 email: tlasserre.cloud@gmail.com
 phone: by private message
 completeProject: 8

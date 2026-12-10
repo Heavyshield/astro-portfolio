@@ -1,5 +1,5 @@
 ---
 title: Address
-data: 'Geneva · Toulouse'
+data: 'Toulouse, France'
 icon: icon-map-signs
 ---
